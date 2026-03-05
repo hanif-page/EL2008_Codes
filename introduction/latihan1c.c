@@ -13,11 +13,11 @@ int main()
     float gasFuelConsumption = 1.15; // 1.15 km/L
 
     float distanceToIntersection = 3; // 3 km
-    float distanceIntersectionToNearestGasStation = 1; // 1 KM
+    // float distanceIntersectionToNearestGasStation = 1; // 1 KM
     float distanceShortcutToSchool = 6; // 6 km, from intersection to school with guarantee no traffic 
     float distanceNormalPathToSchool = 4; // 4 km from intersection to school, but might get into a traffic
 
-    int isArrive = 0;
+    // int isArrive = 0;
 
     float currentDistance = 0;
 
